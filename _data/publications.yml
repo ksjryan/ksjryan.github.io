@@ -21,13 +21,18 @@ sections:
               from grip force, the paper shows how compact in-hand motion can
               communicate virtual tool direction, length, and tool-matched
               dynamics in VR.
-            video_note: "A video link will be added here when available."
+            video_id: "ARyHcoQcAVk"
             authors_html: >-
               <strong class="author-name">Kang, S.</strong>, Kim, G., Shin,
               S., Park, J., Um, J., Rus, D., Kim, S.
             venue: "UIST 2026"
             venue_detail: "The ACM Symposium on User Interface Software and Technology"
             highlight_venue: true
+            links:
+              - label: "Paper"
+                url: "https://dl.acm.org/doi/10.1145/3830398.3830565"
+              - label: "Video"
+                url: "https://youtu.be/ARyHcoQcAVk"
 
           - title: "When Fingers Become Tools: Rendering Virtual Tool Inertia with a Finger-Mounted Extending Rod"
             slug: "when-fingers-become-tools"
