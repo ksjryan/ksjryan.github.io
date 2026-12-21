@@ -6,6 +6,17 @@ sections:
       - title: "Full Papers &mdash; First Author"
         layout: "featured"
         items:
+          - title: "ShearRing: A Cable-Driven Haptic Ring for Fingertip Force Cues through Loading around the PIP Joint in Mixed and Virtual Reality"
+            slug: "shearring"
+            image: "/images/to-appear.svg"
+            image_alt: "To appear"
+            authors_html: >-
+              <strong class="author-name">Kang, S.</strong>, Shin, S., Um, J., Park, J.,
+              Jang, S., Kim, G., Kim, S.
+            venue: "CHI 2027"
+            venue_detail: "ACM Conference on Human Factors in Computing Systems (Accepted)"
+            highlight_venue: true
+
           - title: "Inertia in Your Hand: Rendering Virtual Tool Dynamics via In-Hand Cutaneous Deformation"
             slug: "inertia-in-your-hand"
             image: "/images/InertiaInYourHand_UIST2026.gif"
@@ -172,6 +183,26 @@ sections:
       - title: "Full Papers &mdash; Co-author"
         layout: "standard"
         items:
+          - title: "Adjusting the Next Set: Comparing Four Drill-Adjustment Configurations in Self-Directed Badminton Practice"
+            image: "/images/to-appear.svg"
+            image_alt: "To appear"
+            authors_html: >-
+              Seong, M., Choi, H., Ko, K., <strong class="author-name">Kang, S.</strong>,
+              Shin, S., DelPreto, J., Rus, D., Kim, S.
+            venue: "CHI 2027"
+            venue_detail: "ACM Conference on Human Factors in Computing Systems (Accepted)"
+            highlight_venue: true
+
+          - title: "One-Shot Reality: Spatial Recall and Sustained Multi-Object Interaction with Uninstrumented Physical Objects in VR"
+            image: "/images/to-appear.svg"
+            image_alt: "To appear"
+            authors_html: >-
+              Elsharkawy, A., An, E., Jang, S.,
+              Kim, G., <strong class="author-name">Kang, S.</strong>, Kim, S.
+            venue: "CHI 2027"
+            venue_detail: "ACM Conference on Human Factors in Computing Systems (Accepted)"
+            highlight_venue: true
+
           - title: "MagToTheFuture: Transforming Passive Objects into Circuit-Free Haptic Devices via Magnetic Fields"
             image: "/images/MagToTheFuture_UIST2026.webp"
             authors_html: >-
